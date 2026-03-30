@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Metrie Carriere - Commande</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <img src="/logo-carriere.png" alt="Logo La Metrie Carriere" class="site-logo" />
+      <p class="eyebrow">La Metrie Carriere</p>
+      <h1>Passer une commande</h1>
+      <p class="subtitle">Matériaux, location de matériel et transfert de machine.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card intro-card">
+      <h2>Commande rapide</h2>
+      <p>
+        Sélectionne les matériaux ou prestations dont tu as besoin, ajoute une note si nécessaire,
+        puis envoie la commande. La facture part automatiquement dans le salon Discord prévu.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Matériaux</h2>
+      <div class="pricing-grid" id="materials"></div>
+    </section>
+
+    <section class="card">
+      <h2>Prestations</h2>
+      <div class="pricing-grid" id="services"></div>
+    </section>
+
+    <section class="card">
+      <h2>Notes</h2>
+      <textarea id="notes" rows="4" placeholder="Informations complémentaires..."></textarea>
+    </section>
+
+    <section class="card summary">
+      <h2>Résumé de la commande</h2>
+      <div id="summaryLines" class="summary-lines"></div>
+      <div class="total-row">
+        <span>Total</span>
+        <strong id="totalPrice">0,00 €</strong>
+      </div>
+      <button id="submitBtn">Envoyer la commande</button>
+      <p id="message" class="message"></p>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
